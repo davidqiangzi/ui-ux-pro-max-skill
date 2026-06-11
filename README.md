@@ -1,4 +1,6 @@
 # [UI UX Pro Max](https://uupm.cc)
+
+English | [简体中文](README_zh.md)
  
 <p align="center">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases"><img src="https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=blue" alt="GitHub Release"></a>
@@ -503,6 +505,10 @@ gh pr create
 ```
 
 See [CLAUDE.md](CLAUDE.md) for detailed development guidelines.
+
+## Changelog
+
+See the [CHANGELOG.md](CHANGELOG.md) for details on new features and version history.
 
 ## Star History
 
